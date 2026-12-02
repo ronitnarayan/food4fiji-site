@@ -4,7 +4,7 @@ export const siteConfig = {
   description:
     "Food4Fiji is a planned charity working to provide food and support to people in Fiji.",
   url: "https://food4fiji-site.vercel.app/",
-  contactEmail: "narayanronifoffical@gmail.com",
+  contactEmail: "narayanronitoffical@gmail.com",
 } as const;
 
 export type SiteConfig = typeof siteConfig;
